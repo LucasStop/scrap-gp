@@ -2,9 +2,9 @@
 
 Documento de design do jogo: regras, conteúdo e sensação. Histórias e aceite ficam no [PRD](PRD.md); visual no [DESIGN](../DESIGN.md); origem dos arquivos em [ASSETS](ASSETS.md).
 
-Status: rascunho, aguardando revisão do Lucas.
+Status: aprovado em 2026-12-25 (Lucas).
 
-Como ler: o que não tem marca foi decidido pelo Lucas em 2026-12-25. O que tem **(proposta)** foi sugerido por IA e pode mudar na revisão ou no protótipo.
+Como ler: o que não tem marca foi decidido pelo Lucas em 2026-12-25. O que tem **(proposta)** foi sugerido por IA e aceito como ponto de partida nessa aprovação; pode mudar com o protótipo.
 
 ## 1. Resumo
 - **Em uma frase:** oito criaturas disputam um campeonato mundial em veículos feitos de sofá, banheira e carrinho de supermercado.

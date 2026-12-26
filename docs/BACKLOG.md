@@ -4,7 +4,7 @@ Fonte das issues iniciais. `~/.claude/templates/criar-issues.sh` lê este arquiv
 
 Formato do bloco: `## título`, linhas de metadado (`id:`, `labels:`, `pai:` vira sub-issue, `depende:` vira "bloqueada por") e corpo em Markdown.
 
-Status: rascunho, aguardando aprovação do Lucas.
+Status: Aprovado em 2026-12-25 (Lucas).
 
 ## epic: Fundação
 id: fundacao

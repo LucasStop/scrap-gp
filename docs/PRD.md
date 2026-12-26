@@ -2,7 +2,7 @@
 
 Jogo de corrida com itens e derrapagem, em veículos feitos de sucata, com 8 corredores e até 4 amigos online. Regras completas no [GDD](GDD.md).
 
-Status: rascunho, aguardando aprovação do Lucas.
+Status: aprovado em 2026-12-25 (Lucas).
 
 ## Problem Statement
 Quem joga no computador tem poucas corridas de item boas para abrir com três amigos. As que existem ou dependem de personagem famoso, ou capricham no visual e esquecem a direção. E o Brasil quase só aparece como uma pista genérica de praia.
@@ -42,8 +42,8 @@ Marcos: "P" é o protótipo cinza; "V", o Rio de Janeiro completo, com arte; "L"
 | US-23 | D | Como jogador, quero arenas feitas só para batalha, para a briga ter lugares novos | Dado a atualização instalada, quando escolho batalha, então as arenas novas aparecem ao lado das antigas |
 
 ## Implementation Decisions
-- Godot 4.7.2 com GDScript tipado, com partes copiadas do Templo Torto: [ADR 0001](adr/0001-stack.md) (proposta).
-- O veículo é conta própria, em passo fixo, sobre uma superfície exportada da pista: [ADR 0002](adr/0002-veiculo-e-rede.md) (proposta).
+- Godot 4.7.2 com GDScript tipado, com partes copiadas do Templo Torto: [ADR 0001](adr/0001-stack.md).
+- O veículo é conta própria, em passo fixo, sobre uma superfície exportada da pista: [ADR 0002](adr/0002-veiculo-e-rede.md).
 - A rede é provada no protótipo, com oito na pista, antes da primeira pista com arte.
 - Sem servidor, banco de dados nem cadastro.
 - Suporte pelo mesmo formulário dos seis jogos ([ARCHITECTURE](ARCHITECTURE.md)).
@@ -71,9 +71,11 @@ Marcos: "P" é o protótipo cinza; "V", o Rio de Janeiro completo, com arte; "L"
 - **Últimas Férias** é do mesmo estúdio e também usa veículo improvisado. Aqui há motor, volta, item e nitro; lá, não.
 - **Plano longo:** uma pista por estado, nos 10 principais países. O lançamento tem quatro; o formato de pista precisa aceitar as próximas sem mudar o código.
 
-### Perguntas para o Lucas
-1. O quarto veículo pode ser uma geladeira deitada? Proposta: sim, rápida em reta e ruim de curva.
-2. Os pilotos podem ser criaturas de sucata: bola de estopa, lagarto de mangueira, coruja de calota e sapo de pneu? Proposta: sim, e só a aparência muda.
-3. A história tem 4 duelos, 4 corridas e a Taça Brasil, perto de 45 minutos? Proposta: sim.
-4. Pistas, pilotos e veículos já vêm abertos na corrida avulsa? Proposta: sim, para jogar com amigos no primeiro dia.
-5. Rival do computador nunca ganha velocidade por estar atrás? Proposta: sim, só os itens ajudam quem está atrás.
+### Decisões da revisão
+Valem desde a aprovação de 2026-12-25:
+1. O quarto veículo é uma geladeira deitada, rápida em reta e ruim de curva.
+2. Os pilotos são bola de estopa, lagarto de mangueira, coruja de calota e sapo de pneu, e só a aparência muda.
+3. A história tem 4 duelos, 4 corridas e a Taça Brasil, perto de 45 minutos.
+4. Pistas, pilotos e veículos já vêm abertos na corrida avulsa.
+5. Rival do computador nunca ganha velocidade por estar atrás; só os itens ajudam quem está atrás.
+6. O jogo é grátis por enquanto, como os outros cinco.

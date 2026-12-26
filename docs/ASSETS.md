@@ -16,7 +16,7 @@ Regra: só entra em repositório público o que permite redistribuição do arqu
 | Logo e ícone | SVG gerado por script | `design/brand/` | `assets/ui/` |
 
 ## Lista de produção
-Status: rascunho (proposta).
+Status: aprovado em 2026-12-25 (Lucas).
 
 | ID | Nome | Tipo | Marco | Estado |
 |---|---|---|---|---|

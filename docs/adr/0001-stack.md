@@ -1,6 +1,6 @@
 # ADR 0001: Stack do projeto
 
-- Status: proposta
+- Status: aceita, aprovada em 2026-12-25 (Lucas)
 - Data: 2026-12-25
 
 ## Contexto

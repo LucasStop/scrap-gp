@@ -1,6 +1,6 @@
 # ADR 0002: Veículo e rede
 
-- Status: proposta
+- Status: aceita, aprovada em 2026-12-25 (Lucas)
 - Data: 2026-12-25
 
 ## Contexto
