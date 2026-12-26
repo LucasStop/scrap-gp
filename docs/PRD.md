@@ -63,7 +63,7 @@ Marcos: "P" é o protótipo cinza; "V", o Rio de Janeiro completo, com arte; "L"
 - Proposta: voz, recordes mundiais, criador de pistas, celular e console.
 
 ## Medidas de sucesso (proposta)
-- **Protótipo:** três pessoas correm sem item e com item; pelo menos duas pedem outra corrida já na versão sem item. Se não, a direção muda antes da arte.
+- **Protótipo:** o agente testa no Mac e no Nitro, sozinho e com as duas máquinas na mesma sala, e tudo funciona. Quando o Lucas joga, o sinal bom é: ele quer outra corrida já na versão sem item. Se não, a direção muda antes da arte. O teste com três pessoas foi adiado em 2026-12-26; o teste do Lucas não trava. A diversão que ninguém testou é um risco aceito.
 - **Lançamento:** três pessoas de fora terminam uma taça online, uma em cada sistema, sem ajuda.
 
 ## Further Notes
