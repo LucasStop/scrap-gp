@@ -41,7 +41,7 @@ Perfil: jogo · Stack: Godot 4.7.2 (GDScript tipado) (ver `.projeto.yml`)
 - Ângulo em graus nos dados e nos documentos, radiano só na chamada da engine.
 
 ## Notas do projeto
-- Item marcado **(proposta)** no GDD ainda não foi decidido pelo Lucas: não tratar como regra fechada.
+- Item marcado **(proposta)** no GDD é ponto de partida aceito pelo Lucas: seguir, e mudar só com resultado de protótipo e atualização do GDD.
 - Nada que lembre a Nintendo em nome, item, som, personagem ou pista.
 - Rival do computador segue as mesmas regras e não ganha velocidade por estar atrás.
 - O `pixel_view.gd` do Templo Torto não serve aqui, porque a câmera é em perspectiva.

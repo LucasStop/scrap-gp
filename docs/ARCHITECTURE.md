@@ -2,7 +2,7 @@
 
 Visão das partes do sistema e de como se conectam. Cada parte aqui ganha uma linha em [TESTING.md](TESTING.md). Decisões difíceis de reverter viram ADR em [adr/](adr/). Telas em [../design/telas.md](../design/telas.md).
 
-Status: rascunho, aguardando aprovação do Lucas. Tudo aqui é proposta até lá.
+Status: aprovado em 2026-12-25 (Lucas).
 
 ## 1. Contexto
 - **O que o sistema faz:** jogo de corrida para computador. Sozinho, roda sem internet. Online, uma pessoa hospeda e até três entram; o computador completa oito. Regras no [GDD](GDD.md).
@@ -139,5 +139,5 @@ A conta é criada pelo Lucas, na issue de suporte do Palco Abaixo. O endereço f
 
 | ADR | Decisão | Status |
 |---|---|---|
-| [0001](adr/0001-stack.md) | Godot 4.7.2 e as ferramentas do Templo Torto | proposta |
-| [0002](adr/0002-veiculo-e-rede.md) | Veículo em conta própria sobre superfície exportada, decidido por quem hospeda | proposta |
+| [0001](adr/0001-stack.md) | Godot 4.7.2 e as ferramentas do Templo Torto | aceita |
+| [0002](adr/0002-veiculo-e-rede.md) | Veículo em conta própria sobre superfície exportada, decidido por quem hospeda | aceita |

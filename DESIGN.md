@@ -2,7 +2,7 @@
 
 Fonte única da identidade visual e dos padrões de interface. Regras do jogo ficam no [GDD](docs/GDD.md).
 
-Status do design system: rascunho, aguardando aprovação do Lucas.
+Status do design system: aprovado em 2026-12-25 (Lucas).
 
 ## 1. Brand
 - Produto: jogo de corrida com itens e derrapagem, em veículos feitos de sucata.
