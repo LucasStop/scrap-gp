@@ -368,3 +368,5 @@ depende: us-16, us-17, arte
 Capa com o logo sobre arte do jogo, imagem com os quatro veículos na pista, texto da página, instruções para abrir, aviso de privacidade e declaração de uso de IA.
 
 Aceite: página completa em rascunho, sem nada que lembre marca de outra empresa, aprovada pelo Lucas antes de publicar.
+
+Mídia e divulgação (GIFs, banner, trailer, miniatura, devlog e conferência) seguem `docs/PUBLISH.md` da pasta `draft-take` do estúdio, fora deste repositório.
